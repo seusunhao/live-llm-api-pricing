@@ -1,41 +1,11 @@
 {
-  "generated_at": "2026-12-30T04:33:13Z",
+  "generated_at": "2026-12-31T12:18:02Z",
   "source": "OpenRouter public API (https://openrouter.ai/api/v1/models)",
   "license": "CC BY 4.0",
   "currency": "USD",
   "unit": "per 1M tokens",
   "calculator": "https://fossdeals.com/llm-pricing/",
   "models": [
-    {
-      "id": "google/lyria-3-clip-preview",
-      "name": "Google: Lyria 3 Clip Preview",
-      "provider": "google",
-      "input_per_1m": 0.0,
-      "output_per_1m": 0.0,
-      "out_in_ratio": null,
-      "context_length": 1048576,
-      "is_free": true
-    },
-    {
-      "id": "google/lyria-3-pro-preview",
-      "name": "Google: Lyria 3 Pro Preview",
-      "provider": "google",
-      "input_per_1m": 0.0,
-      "output_per_1m": 0.0,
-      "out_in_ratio": null,
-      "context_length": 1048576,
-      "is_free": true
-    },
-    {
-      "id": "google/lyria-4",
-      "name": "Google: Lyria 4",
-      "provider": "google",
-      "input_per_1m": 0.0,
-      "output_per_1m": 0.0,
-      "out_in_ratio": null,
-      "context_length": 1048576,
-      "is_free": true
-    },
     {
       "id": "z-ai/glm-5.3:free",
       "name": "Z.ai: GLM 5.3 (free)",
@@ -87,13 +57,13 @@
       "is_free": false
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "provider": "deepseek",
-      "input_per_1m": 0.015,
-      "output_per_1m": 0.06,
-      "out_in_ratio": 4.0,
-      "context_length": 1048576,
+      "id": "google/gemma-3-4b-it",
+      "name": "Google: Gemma 3 4B",
+      "provider": "google",
+      "input_per_1m": 0.04,
+      "output_per_1m": 0.05,
+      "out_in_ratio": 1.25,
+      "context_length": 131072,
       "is_free": false
     },
     {
@@ -107,13 +77,13 @@
       "is_free": false
     },
     {
-      "id": "google/gemma-3-4b-it",
-      "name": "Google: Gemma 3 4B",
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
       "provider": "google",
-      "input_per_1m": 0.05,
-      "output_per_1m": 0.1,
-      "out_in_ratio": 2.0,
-      "context_length": 131072,
+      "input_per_1m": 0.059,
+      "output_per_1m": 0.098,
+      "out_in_ratio": 1.661,
+      "context_length": 262144,
       "is_free": false
     },
     {
@@ -143,6 +113,16 @@
       "input_per_1m": 0.042,
       "output_per_1m": 0.12,
       "out_in_ratio": 2.857,
+      "context_length": 1048576,
+      "is_free": false
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "provider": "qwen",
+      "input_per_1m": 0.02,
+      "output_per_1m": 0.15,
+      "out_in_ratio": 7.5,
       "context_length": 1048576,
       "is_free": false
     },
@@ -190,9 +170,9 @@
       "id": "google/gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B",
       "provider": "google",
-      "input_per_1m": 0.0638,
-      "output_per_1m": 0.1913,
-      "out_in_ratio": 2.998,
+      "input_per_1m": 0.0455,
+      "output_per_1m": 0.221,
+      "out_in_ratio": 4.857,
       "context_length": 262144,
       "is_free": false
     },
@@ -214,16 +194,6 @@
       "output_per_1m": 0.2,
       "out_in_ratio": 2.667,
       "context_length": 131072,
-      "is_free": false
-    },
-    {
-      "id": "google/gemma-4-31b-it",
-      "name": "Google: Gemma 4 31B",
-      "provider": "google",
-      "input_per_1m": 0.103,
-      "output_per_1m": 0.173,
-      "out_in_ratio": 1.68,
-      "context_length": 262144,
       "is_free": false
     },
     {
@@ -297,16 +267,6 @@
       "is_free": false
     },
     {
-      "id": "meta-llama/llama-guard-4-12b",
-      "name": "Meta: Llama Guard 4 12B",
-      "provider": "meta-llama",
-      "input_per_1m": 0.18,
-      "output_per_1m": 0.18,
-      "out_in_ratio": 1.0,
-      "context_length": 163840,
-      "is_free": false
-    },
-    {
       "id": "qwen/qwen3-14b",
       "name": "Qwen: Qwen3 14B",
       "provider": "qwen",
@@ -327,16 +287,6 @@
       "is_free": false
     },
     {
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "provider": "minimax",
-      "input_per_1m": 0.075,
-      "output_per_1m": 0.3,
-      "out_in_ratio": 4.0,
-      "context_length": 1048576,
-      "is_free": false
-    },
-    {
       "id": "meta-llama/llama-3.2-3b-instruct",
       "name": "Meta: Llama 3.2 3B Instruct",
       "provider": "meta-llama",
@@ -344,16 +294,6 @@
       "output_per_1m": 0.33,
       "out_in_ratio": 6.6,
       "context_length": 131072,
-      "is_free": false
-    },
-    {
-      "id": "qwen/qwen3-30b-a3b-instruct-2507",
-      "name": "Qwen: Qwen3 30B A3B Instruct 2507",
-      "provider": "qwen",
-      "input_per_1m": 0.09,
-      "output_per_1m": 0.3,
-      "out_in_ratio": 3.333,
-      "context_length": 262144,
       "is_free": false
     },
     {
@@ -377,23 +317,13 @@
       "is_free": false
     },
     {
-      "id": "mistralai/voxtral-small-24b-2507",
-      "name": "Mistral: Voxtral Small 24B 2507",
-      "provider": "mistralai",
-      "input_per_1m": 0.1,
-      "output_per_1m": 0.3,
-      "out_in_ratio": 3.0,
-      "context_length": 32768,
-      "is_free": false
-    },
-    {
-      "id": "qwen/qwen4-35b-a3b",
-      "name": "Qwen: Qwen4 35B A3B",
+      "id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507",
       "provider": "qwen",
-      "input_per_1m": 0.06,
-      "output_per_1m": 0.36,
-      "out_in_ratio": 6.0,
-      "context_length": 1048576,
+      "input_per_1m": 0.1,
+      "output_per_1m": 0.32,
+      "out_in_ratio": 3.2,
+      "context_length": 262144,
       "is_free": false
     },
     {
@@ -447,16 +377,6 @@
       "is_free": false
     },
     {
-      "id": "openai/gpt-oss-safeguard-20b",
-      "name": "OpenAI: gpt-oss-safeguard-20b",
-      "provider": "openai",
-      "input_per_1m": 0.17,
-      "output_per_1m": 0.36,
-      "out_in_ratio": 2.118,
-      "context_length": 131072,
-      "is_free": false
-    },
-    {
       "id": "google/gemma-3-27b-it",
       "name": "Google: Gemma 3 27B",
       "provider": "google",
@@ -507,36 +427,6 @@
       "is_free": false
     },
     {
-      "id": "qwen/qwen3.8-flash",
-      "name": "Qwen: Qwen3.8 Flash",
-      "provider": "qwen",
-      "input_per_1m": 0.15,
-      "output_per_1m": 0.47,
-      "out_in_ratio": 3.133,
-      "context_length": 1000000,
-      "is_free": false
-    },
-    {
-      "id": "qwen/qwen3-30b-a3b",
-      "name": "Qwen: Qwen3 30B A3B",
-      "provider": "qwen",
-      "input_per_1m": 0.12,
-      "output_per_1m": 0.5,
-      "out_in_ratio": 4.167,
-      "context_length": 40960,
-      "is_free": false
-    },
-    {
-      "id": "qwen/qwen3-235b-a22b-2507",
-      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
-      "provider": "qwen",
-      "input_per_1m": 0.09,
-      "output_per_1m": 0.55,
-      "out_in_ratio": 6.111,
-      "context_length": 262144,
-      "is_free": false
-    },
-    {
       "id": "deepseek/deepseek-v3.2",
       "name": "DeepSeek: DeepSeek V3.2",
       "provider": "deepseek",
@@ -547,63 +437,173 @@
       "is_free": false
     },
     {
-      "id": "deepseek/deepseek-v3.2-exp",
-      "name": "DeepSeek: DeepSeek V3.2 Exp",
-      "provider": "deepseek",
-      "input_per_1m": 0.27,
-      "output_per_1m": 0.41,
-      "out_in_ratio": 1.519,
-      "context_length": 163840,
+      "id": "meta-llama/llama-4-maverick",
+      "name": "Meta: Llama 4 Maverick",
+      "provider": "meta-llama",
+      "input_per_1m": 0.35,
+      "output_per_1m": 1.0,
+      "out_in_ratio": 2.857,
+      "context_length": 524288,
       "is_free": false
     },
     {
-      "id": "mistralai/mistral-small-2603",
-      "name": "Mistral: Mistral Small 4",
+      "id": "minimax/minimax-m3",
+      "name": "MiniMax: MiniMax M3",
+      "provider": "minimax",
+      "input_per_1m": 0.3,
+      "output_per_1m": 1.2,
+      "out_in_ratio": 4.0,
+      "context_length": 1048576,
+      "is_free": false
+    },
+    {
+      "id": "mistralai/mistral-large-2512",
+      "name": "Mistral: Mistral Large 3 2512",
       "provider": "mistralai",
-      "input_per_1m": 0.15,
-      "output_per_1m": 0.6,
-      "out_in_ratio": 4.0,
+      "input_per_1m": 0.5,
+      "output_per_1m": 1.5,
+      "out_in_ratio": 3.0,
       "context_length": 262144,
       "is_free": false
     },
     {
-      "id": "qwen/qwen3-vl-30b-a3b-instruct",
-      "name": "Qwen: Qwen3 VL 30B A3B Instruct",
+      "id": "mistralai/mistral-large-4-0",
+      "name": "Mistral: Mistral Large 4",
+      "provider": "mistralai",
+      "input_per_1m": 0.7,
+      "output_per_1m": 2.1,
+      "out_in_ratio": 3.0,
+      "context_length": 1048576,
+      "is_free": false
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "provider": "deepseek",
+      "input_per_1m": 1.3,
+      "output_per_1m": 2.6,
+      "out_in_ratio": 2.0,
+      "context_length": 1048576,
+      "is_free": false
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "name": "MiniMax: MiniMax M4",
+      "provider": "minimax",
+      "input_per_1m": 0.8,
+      "output_per_1m": 3.1,
+      "out_in_ratio": 3.875,
+      "context_length": 1048576,
+      "is_free": false
+    },
+    {
+      "id": "google/gemini-3.8-flash",
+      "name": "Google: Gemini 3.8 Flash",
+      "provider": "google",
+      "input_per_1m": 0.825,
+      "output_per_1m": 4.125,
+      "out_in_ratio": 5.0,
+      "context_length": 1048576,
+      "is_free": false
+    },
+    {
+      "id": "qwen/qwen4-max",
+      "name": "Qwen: Qwen4 Max",
       "provider": "qwen",
-      "input_per_1m": 0.15,
-      "output_per_1m": 0.6,
-      "out_in_ratio": 4.0,
-      "context_length": 262144,
+      "input_per_1m": 1.425,
+      "output_per_1m": 4.275,
+      "out_in_ratio": 3.0,
+      "context_length": 1000000,
       "is_free": false
     },
     {
-      "id": "openai/gpt-4o-mini",
-      "name": "OpenAI: GPT-4o-mini",
+      "id": "z-ai/glm-5.4",
+      "name": "Z.ai: GLM 5.4",
+      "provider": "z-ai",
+      "input_per_1m": 1.4,
+      "output_per_1m": 4.4,
+      "out_in_ratio": 3.143,
+      "context_length": 1048576,
+      "is_free": false
+    },
+    {
+      "id": "x-ai/grok-4.7",
+      "name": "SpaceXSI: Grok 4.7",
+      "provider": "x-ai",
+      "input_per_1m": 2.0,
+      "output_per_1m": 6.0,
+      "out_in_ratio": 3.0,
+      "context_length": 500000,
+      "is_free": false
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "provider": "moonshotai",
+      "input_per_1m": 0.3,
+      "output_per_1m": 8.0,
+      "out_in_ratio": 26.667,
+      "context_length": 1048576,
+      "is_free": false
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "provider": "anthropic",
+      "input_per_1m": 2.0,
+      "output_per_1m": 10.0,
+      "out_in_ratio": 5.0,
+      "context_length": 1000000,
+      "is_free": false
+    },
+    {
+      "id": "google/gemini-3.1-pro-preview",
+      "name": "Google: Gemini 3.1 Pro Preview",
+      "provider": "google",
+      "input_per_1m": 2.0,
+      "output_per_1m": 12.0,
+      "out_in_ratio": 6.0,
+      "context_length": 1048576,
+      "is_free": false
+    },
+    {
+      "id": "moonshotai/kimi-k3",
+      "name": "MoonshotAI: Kimi K3",
+      "provider": "moonshotai",
+      "input_per_1m": 0.192,
+      "output_per_1m": 15.9,
+      "out_in_ratio": 82.812,
+      "context_length": 1048576,
+      "is_free": false
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Anthropic: Claude Opus 5.6",
+      "provider": "anthropic",
+      "input_per_1m": 4.0,
+      "output_per_1m": 20.0,
+      "out_in_ratio": 5.0,
+      "context_length": 1000000,
+      "is_free": false
+    },
+    {
+      "id": "openai/gpt-6.3-astra",
+      "name": "OpenAI: GPT-6.3 Astra",
       "provider": "openai",
-      "input_per_1m": 0.15,
-      "output_per_1m": 0.6,
-      "out_in_ratio": 4.0,
-      "context_length": 128000,
+      "input_per_1m": 8.0,
+      "output_per_1m": 40.0,
+      "out_in_ratio": 5.0,
+      "context_length": 1050000,
       "is_free": false
     },
     {
-      "id": "openai/gpt-4o-mini-2024-07-18",
-      "name": "OpenAI: GPT-4o-mini (2024-07-18)",
+      "id": "openai/gpt-6.2-astra-pro",
+      "name": "OpenAI: GPT-6.2 Astra Pro",
       "provider": "openai",
-      "input_per_1m": 0.15,
-      "output_per_1m": 0.6,
-      "out_in_ratio": 4.0,
-      "context_length": 128000,
-      "is_free": false
-    },
-    {
-      "id": "qwen/qwen-2.5-72b-instruct",
-      "name": "Qwen2.5 72B Instruct",
-      "provider": "qwen",
-      "input_per_1m": 0.36,
-      "output_per_1m": 0.4,
-      "out_in_ratio": 1.111,
-      "context_length": 32768,
+      "input_per_1m": 8.0,
+      "output_per_1m": 40.0,
+      "out_in_ratio": 5.0,
+      "context_length": 1050000,
       "is_free": false
     }
   ]
