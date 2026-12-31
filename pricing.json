@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:18:02Z",
+  "generated_at": "2026-12-31T18:18:27Z",
   "source": "OpenRouter public API (https://openrouter.ai/api/v1/models)",
   "license": "CC BY 4.0",
   "currency": "USD",
@@ -57,16 +57,6 @@
       "is_free": false
     },
     {
-      "id": "google/gemma-3-4b-it",
-      "name": "Google: Gemma 3 4B",
-      "provider": "google",
-      "input_per_1m": 0.04,
-      "output_per_1m": 0.05,
-      "out_in_ratio": 1.25,
-      "context_length": 131072,
-      "is_free": false
-    },
-    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
       "provider": "mistralai",
@@ -74,6 +64,16 @@
       "output_per_1m": 0.08,
       "out_in_ratio": 1.6,
       "context_length": 32768,
+      "is_free": false
+    },
+    {
+      "id": "google/gemma-3-4b-it",
+      "name": "Google: Gemma 3 4B",
+      "provider": "google",
+      "input_per_1m": 0.05,
+      "output_per_1m": 0.1,
+      "out_in_ratio": 2.0,
+      "context_length": 131072,
       "is_free": false
     },
     {
@@ -197,16 +197,6 @@
       "is_free": false
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "provider": "deepseek",
-      "input_per_1m": 0.05,
-      "output_per_1m": 0.24,
-      "out_in_ratio": 4.8,
-      "context_length": 1048576,
-      "is_free": false
-    },
-    {
       "id": "mistralai/ministral-8b-2512",
       "name": "Mistral: Ministral 3 8B 2512",
       "provider": "mistralai",
@@ -284,6 +274,16 @@
       "output_per_1m": 0.28,
       "out_in_ratio": 3.5,
       "context_length": 131072,
+      "is_free": false
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "provider": "minimax",
+      "input_per_1m": 0.075,
+      "output_per_1m": 0.3,
+      "out_in_ratio": 4.0,
+      "context_length": 1048576,
       "is_free": false
     },
     {
