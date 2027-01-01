@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:18:59Z",
+  "generated_at": "2027-01-01T18:19:21Z",
   "source": "OpenRouter public API (https://openrouter.ai/api/v1/models)",
   "license": "CC BY 4.0",
   "currency": "USD",
@@ -77,26 +77,6 @@
       "is_free": false
     },
     {
-      "id": "google/gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B",
-      "provider": "google",
-      "input_per_1m": 0.0329,
-      "output_per_1m": 0.1206,
-      "out_in_ratio": 3.666,
-      "context_length": 262144,
-      "is_free": false
-    },
-    {
-      "id": "google/gemma-4-31b-it",
-      "name": "Google: Gemma 4 31B",
-      "provider": "google",
-      "input_per_1m": 0.059,
-      "output_per_1m": 0.098,
-      "out_in_ratio": 1.661,
-      "context_length": 262144,
-      "is_free": false
-    },
-    {
       "id": "qwen/qwen3.7-flash",
       "name": "Qwen: Qwen3.7 Flash",
       "provider": "qwen",
@@ -114,16 +94,6 @@
       "output_per_1m": 0.13,
       "out_in_ratio": 4.333,
       "context_length": 131072,
-      "is_free": false
-    },
-    {
-      "id": "mistralai/mistral-5-nano",
-      "name": "Mistral: Mistral 5 Nano",
-      "provider": "mistralai",
-      "input_per_1m": 0.042,
-      "output_per_1m": 0.12,
-      "out_in_ratio": 2.857,
-      "context_length": 1048576,
       "is_free": false
     },
     {
@@ -167,6 +137,16 @@
       "is_free": false
     },
     {
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "provider": "google",
+      "input_per_1m": 0.079,
+      "output_per_1m": 0.132,
+      "out_in_ratio": 1.671,
+      "context_length": 262144,
+      "is_free": false
+    },
+    {
       "id": "deepseek/deepseek-v4-flash-0731",
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
       "provider": "deepseek",
@@ -174,6 +154,16 @@
       "output_per_1m": 0.18,
       "out_in_ratio": 3.0,
       "context_length": 1048576,
+      "is_free": false
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B",
+      "provider": "google",
+      "input_per_1m": 0.0455,
+      "output_per_1m": 0.221,
+      "out_in_ratio": 4.857,
+      "context_length": 262144,
       "is_free": false
     },
     {
@@ -207,8 +197,8 @@
       "is_free": false
     },
     {
-      "id": "mistralai/mistral-5-flash",
-      "name": "Mistral: Mistral 5 Flash",
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral: Mistral 5 Nano",
       "provider": "mistralai",
       "input_per_1m": 0.084,
       "output_per_1m": 0.24,
@@ -274,6 +264,16 @@
       "output_per_1m": 0.28,
       "out_in_ratio": 3.5,
       "context_length": 131072,
+      "is_free": false
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "provider": "minimax",
+      "input_per_1m": 0.075,
+      "output_per_1m": 0.3,
+      "out_in_ratio": 4.0,
+      "context_length": 1048576,
       "is_free": false
     },
     {
