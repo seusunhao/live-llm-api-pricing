@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:18:39Z",
+  "generated_at": "2027-01-01T06:18:49Z",
   "source": "OpenRouter public API (https://openrouter.ai/api/v1/models)",
   "license": "CC BY 4.0",
   "currency": "USD",
@@ -74,6 +74,16 @@
       "output_per_1m": 0.08,
       "out_in_ratio": 1.6,
       "context_length": 32768,
+      "is_free": false
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B",
+      "provider": "google",
+      "input_per_1m": 0.0329,
+      "output_per_1m": 0.1206,
+      "out_in_ratio": 3.666,
+      "context_length": 262144,
       "is_free": false
     },
     {
@@ -167,16 +177,6 @@
       "is_free": false
     },
     {
-      "id": "google/gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B",
-      "provider": "google",
-      "input_per_1m": 0.0455,
-      "output_per_1m": 0.221,
-      "out_in_ratio": 4.857,
-      "context_length": 262144,
-      "is_free": false
-    },
-    {
       "id": "deepseek/deepseek-v4-flash",
       "name": "DeepSeek: DeepSeek V4 Flash 0423",
       "provider": "deepseek",
@@ -194,16 +194,6 @@
       "output_per_1m": 0.2,
       "out_in_ratio": 2.667,
       "context_length": 131072,
-      "is_free": false
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "provider": "deepseek",
-      "input_per_1m": 0.05,
-      "output_per_1m": 0.24,
-      "out_in_ratio": 4.8,
-      "context_length": 1048576,
       "is_free": false
     },
     {
@@ -284,16 +274,6 @@
       "output_per_1m": 0.28,
       "out_in_ratio": 3.5,
       "context_length": 131072,
-      "is_free": false
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "provider": "minimax",
-      "input_per_1m": 0.075,
-      "output_per_1m": 0.3,
-      "out_in_ratio": 4.0,
-      "context_length": 1048576,
       "is_free": false
     },
     {
@@ -423,6 +403,26 @@
       "input_per_1m": 0.1,
       "output_per_1m": 0.5,
       "out_in_ratio": 5.0,
+      "context_length": 1000000,
+      "is_free": false
+    },
+    {
+      "id": "qwen/qwen3.8-omni-flash",
+      "name": "Qwen: Qwen3.8 Omni Flash",
+      "provider": "qwen",
+      "input_per_1m": 0.15,
+      "output_per_1m": 0.47,
+      "out_in_ratio": 3.133,
+      "context_length": 1000000,
+      "is_free": false
+    },
+    {
+      "id": "qwen/qwen3.8-flash",
+      "name": "Qwen: Qwen3.8 Flash",
+      "provider": "qwen",
+      "input_per_1m": 0.15,
+      "output_per_1m": 0.47,
+      "out_in_ratio": 3.133,
       "context_length": 1000000,
       "is_free": false
     },
