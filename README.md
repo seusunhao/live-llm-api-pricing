@@ -2,7 +2,7 @@
 
 Real per-token prices for 60 text LLMs, synced from the [OpenRouter](https://openrouter.ai) public API and refreshed every 6 hours.
 
-**Last updated: 2027-01-01 06:18 UTC** · Machine-readable: [`pricing.json`](pricing.json) · [`pricing.csv`](pricing.csv)
+**Last updated: 2027-01-01 12:18 UTC** · Machine-readable: [`pricing.json`](pricing.json) · [`pricing.csv`](pricing.csv)
 
 Want to estimate your monthly bill for a workload (RAG, chat, coding agent)? Use the free calculator at [fossdeals.com/llm-pricing](https://fossdeals.com/llm-pricing/) — it models input/output token mix, because the cheapest model on input price is often not the cheapest once output tokens dominate.
 
@@ -14,10 +14,11 @@ Want to estimate your monthly bill for a workload (RAG, chat, coding agent)? Use
 | Google: Gemma 4 26B A4B (free) | google | Free | Free | - | 262K |
 | Google: Gemma 4 31B (free) | google | Free | Free | - | 262K |
 | Mistral: Mistral Nemo | mistralai | $0.03 | $0.03 | 1.0x | 131K |
+| Meta: Llama 3.1 8B Instruct | meta-llama | $0.02 | $0.04 | 2.0x | 131K |
 | Google: Gemma 3 4B | google | $0.04 | $0.05 | 1.2x | 131K |
-| Meta: Llama 3.1 8B Instruct | meta-llama | $0.05 | $0.08 | 1.6x | 131K |
 | Mistral: Mistral Small 3 | mistralai | $0.05 | $0.08 | 1.6x | 32K |
 | Google: Gemma 4 26B A4B | google | $0.03 | $0.12 | 3.7x | 262K |
+| Google: Gemma 4 31B | google | $0.06 | $0.10 | 1.7x | 262K |
 | Qwen: Qwen3.7 Flash | qwen | $0.03 | $0.13 | 4.3x | 1M |
 | OpenAI: gpt-oss-20b | openai | $0.03 | $0.13 | 4.3x | 131K |
 | Mistral: Mistral 5 Nano | mistralai | $0.04 | $0.12 | 2.9x | 1.04858M |
@@ -25,7 +26,6 @@ Want to estimate your monthly bill for a workload (RAG, chat, coding agent)? Use
 | Mistral: Ministral 3 3B 2512 | mistralai | $0.10 | $0.10 | 1.0x | 131K |
 | Google: Gemma 3 12B | google | $0.05 | $0.15 | 3.0x | 131K |
 | Qwen: Qwen3.5-9B | qwen | $0.09 | $0.12 | 1.5x | 262K |
-| Google: Gemma 4 31B | google | $0.08 | $0.13 | 1.7x | 262K |
 | DeepSeek: DeepSeek V4 Flash 0731 | deepseek | $0.06 | $0.18 | 3.0x | 1.04858M |
 | DeepSeek: DeepSeek V4 Flash 0423 | deepseek | $0.09 | $0.18 | 2.0x | 1.04858M |
 | Mistral: Mistral Small 3.2 24B | mistralai | $0.07 | $0.20 | 2.7x | 131K |
@@ -59,11 +59,11 @@ Want to estimate your monthly bill for a workload (RAG, chat, coding agent)? Use
 | Mistral: Mistral Large 4 | mistralai | $0.70 | $2.10 | 3.0x | 1.04858M |
 | DeepSeek: DeepSeek V4 Pro 0423 | deepseek | $1.30 | $2.60 | 2.0x | 1.04858M |
 | MiniMax: MiniMax M4 | minimax | $0.80 | $3.10 | 3.9x | 1.04858M |
-| Google: Gemini 3.8 Flash | google | $0.82 | $4.12 | 5.0x | 1.04858M |
 | Qwen: Qwen4 Max | qwen | $1.43 | $4.28 | 3.0x | 1M |
 | Z.ai: GLM 5.4 | z-ai | $1.40 | $4.40 | 3.1x | 1.04858M |
 | SpaceXSI: Grok 4.7 | x-ai | $2.00 | $6.00 | 3.0x | 500K |
 | MoonshotAI: Kimi K3.1 Pro | moonshotai | $0.30 | $8.00 | 26.7x | 1.04858M |
+| Google: Gemini 3.8 Flash | google | $1.65 | $8.25 | 5.0x | 1.04858M |
 | Anthropic: Claude Sonnet 5.6 | anthropic | $2.00 | $10.00 | 5.0x | 1M |
 | Google: Gemini 3.1 Pro Preview | google | $2.00 | $12.00 | 6.0x | 1.04858M |
 | MoonshotAI: Kimi K3 | moonshotai | $0.19 | $15.90 | 82.8x | 1.04858M |
