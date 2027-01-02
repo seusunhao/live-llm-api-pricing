@@ -2,7 +2,7 @@
 
 Real per-token prices for 60 text LLMs, synced from the [OpenRouter](https://openrouter.ai) public API and refreshed every 6 hours.
 
-**Last updated: 2027-01-01 18:19 UTC** · Machine-readable: [`pricing.json`](pricing.json) · [`pricing.csv`](pricing.csv)
+**Last updated: 2027-01-02 00:19 UTC** · Machine-readable: [`pricing.json`](pricing.json) · [`pricing.csv`](pricing.csv)
 
 Want to estimate your monthly bill for a workload (RAG, chat, coding agent)? Use the free calculator at [fossdeals.com/llm-pricing](https://fossdeals.com/llm-pricing/) — it models input/output token mix, because the cheapest model on input price is often not the cheapest once output tokens dominate.
 
@@ -14,18 +14,18 @@ Want to estimate your monthly bill for a workload (RAG, chat, coding agent)? Use
 | Google: Gemma 4 26B A4B (free) | google | Free | Free | - | 262K |
 | Google: Gemma 4 31B (free) | google | Free | Free | - | 262K |
 | Mistral: Mistral Nemo | mistralai | $0.03 | $0.03 | 1.0x | 131K |
-| Meta: Llama 3.1 8B Instruct | meta-llama | $0.02 | $0.04 | 2.0x | 131K |
 | Google: Gemma 3 4B | google | $0.04 | $0.05 | 1.2x | 131K |
+| Google: Gemma 4 26B A4B | google | $0.02 | $0.09 | 3.6x | 262K |
+| Meta: Llama 3.1 8B Instruct | meta-llama | $0.05 | $0.08 | 1.6x | 131K |
 | Mistral: Mistral Small 3 | mistralai | $0.05 | $0.08 | 1.6x | 32K |
+| Google: Gemma 4 31B | google | $0.06 | $0.10 | 1.7x | 262K |
 | Qwen: Qwen3.7 Flash | qwen | $0.03 | $0.13 | 4.3x | 1M |
 | OpenAI: gpt-oss-20b | openai | $0.03 | $0.13 | 4.3x | 131K |
 | Qwen: Qwen4 35B A3B | qwen | $0.02 | $0.15 | 7.5x | 1.04858M |
 | Mistral: Ministral 3 3B 2512 | mistralai | $0.10 | $0.10 | 1.0x | 131K |
 | Google: Gemma 3 12B | google | $0.05 | $0.15 | 3.0x | 131K |
 | Qwen: Qwen3.5-9B | qwen | $0.09 | $0.12 | 1.5x | 262K |
-| Google: Gemma 4 31B | google | $0.08 | $0.13 | 1.7x | 262K |
 | DeepSeek: DeepSeek V4 Flash 0731 | deepseek | $0.06 | $0.18 | 3.0x | 1.04858M |
-| Google: Gemma 4 26B A4B | google | $0.05 | $0.22 | 4.9x | 262K |
 | DeepSeek: DeepSeek V4 Flash 0423 | deepseek | $0.09 | $0.18 | 2.0x | 1.04858M |
 | Mistral: Mistral Small 3.2 24B | mistralai | $0.07 | $0.20 | 2.7x | 131K |
 | Mistral: Ministral 3 8B 2512 | mistralai | $0.15 | $0.15 | 1.0x | 262K |
@@ -33,7 +33,6 @@ Want to estimate your monthly bill for a workload (RAG, chat, coding agent)? Use
 | Z.ai: GLM 5.3 Flash | z-ai | $0.07 | $0.25 | 3.3x | 1.04858M |
 | Qwen: Qwen3.5-Flash | qwen | $0.07 | $0.26 | 4.0x | 1M |
 | DeepSeek: DeepSeek V4.1 Flash 1017 | deepseek | $0.04 | $0.30 | 7.5x | 1.04858M |
-| Qwen: Qwen3 Coder 30B A3B Instruct | qwen | $0.07 | $0.28 | 4.0x | 262K |
 | Qwen: Qwen3 14B | qwen | $0.12 | $0.24 | 2.0x | 40K |
 | Qwen: Qwen3 32B | qwen | $0.08 | $0.28 | 3.5x | 131K |
 | MiniMax: MiniMax M3.1 Flash | minimax | $0.07 | $0.30 | 4.0x | 1.04858M |
@@ -52,6 +51,7 @@ Want to estimate your monthly bill for a workload (RAG, chat, coding agent)? Use
 | Anthropic: Claude Haiku 5.5 | anthropic | $0.10 | $0.50 | 5.0x | 1M |
 | Qwen: Qwen3.8 Omni Flash | qwen | $0.15 | $0.47 | 3.1x | 1M |
 | Qwen: Qwen3.8 Flash | qwen | $0.15 | $0.47 | 3.1x | 1M |
+| Qwen: Qwen3 30B A3B | qwen | $0.12 | $0.50 | 4.2x | 40K |
 | DeepSeek: DeepSeek V3.2 | deepseek | $0.26 | $0.38 | 1.5x | 163K |
 | Meta: Llama 4 Maverick | meta-llama | $0.35 | $1.00 | 2.9x | 524K |
 | MiniMax: MiniMax M3 | minimax | $0.30 | $1.20 | 4.0x | 1.04858M |

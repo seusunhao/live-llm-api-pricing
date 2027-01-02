@@ -3,18 +3,18 @@ z-ai/glm-5.3:free,Z.ai: GLM 5.3 (free),z-ai,0.0,0.0,,1048576,True
 google/gemma-4-26b-a4b-it:free,Google: Gemma 4 26B A4B (free),google,0.0,0.0,,262144,True
 google/gemma-4-31b-it:free,Google: Gemma 4 31B (free),google,0.0,0.0,,262144,True
 mistralai/mistral-nemo,Mistral: Mistral Nemo,mistralai,0.029,0.03,1.034,131072,False
-meta-llama/llama-3.1-8b-instruct,Meta: Llama 3.1 8B Instruct,meta-llama,0.02,0.04,2.000,131072,False
 google/gemma-3-4b-it,Google: Gemma 3 4B,google,0.04,0.05,1.250,131072,False
+google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B,google,0.024,0.086,3.583,262144,False
+meta-llama/llama-3.1-8b-instruct,Meta: Llama 3.1 8B Instruct,meta-llama,0.05,0.08,1.600,131072,False
 mistralai/mistral-small-24b-instruct-2501,Mistral: Mistral Small 3,mistralai,0.05,0.08,1.600,32768,False
+google/gemma-4-31b-it,Google: Gemma 4 31B,google,0.059,0.098,1.661,262144,False
 qwen/qwen3.7-flash,Qwen: Qwen3.7 Flash,qwen,0.03,0.13,4.333,1000000,False
 openai/gpt-oss-20b,OpenAI: gpt-oss-20b,openai,0.03,0.13,4.333,131072,False
 qwen/qwen4-35b-a3b,Qwen: Qwen4 35B A3B,qwen,0.02,0.15,7.500,1048576,False
 mistralai/ministral-3b-2512,Mistral: Ministral 3 3B 2512,mistralai,0.1,0.1,1.000,131072,False
 google/gemma-3-12b-it,Google: Gemma 3 12B,google,0.05,0.15,3.000,131072,False
 qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,qwen,0.085,0.125,1.471,262144,False
-google/gemma-4-31b-it,Google: Gemma 4 31B,google,0.079,0.132,1.671,262144,False
 deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,deepseek,0.06,0.18,3.000,1048576,False
-google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B,google,0.0455,0.221,4.857,262144,False
 deepseek/deepseek-v4-flash,DeepSeek: DeepSeek V4 Flash 0423,deepseek,0.09,0.18,2.000,1048576,False
 mistralai/mistral-small-3.2-24b-instruct,Mistral: Mistral Small 3.2 24B,mistralai,0.075,0.2,2.667,131072,False
 mistralai/ministral-8b-2512,Mistral: Ministral 3 8B 2512,mistralai,0.15,0.15,1.000,262144,False
@@ -22,7 +22,6 @@ mistralai/mistral-5-nano,Mistral: Mistral 5 Nano,mistralai,0.084,0.24,2.857,1048
 z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,z-ai,0.075,0.25,3.333,1048576,False
 qwen/qwen3.5-flash-02-23,Qwen: Qwen3.5-Flash,qwen,0.065,0.26,4.000,1000000,False
 deepseek/deepseek-v4.1-flash-1017,DeepSeek: DeepSeek V4.1 Flash 1017,deepseek,0.04,0.3,7.500,1048576,False
-qwen/qwen3-coder-30b-a3b-instruct,Qwen: Qwen3 Coder 30B A3B Instruct,qwen,0.07,0.28,4.000,262144,False
 qwen/qwen3-14b,Qwen: Qwen3 14B,qwen,0.12,0.24,2.000,40960,False
 qwen/qwen3-32b,Qwen: Qwen3 32B,qwen,0.08,0.28,3.500,131072,False
 minimax/minimax-m3.1-flash,MiniMax: MiniMax M3.1 Flash,minimax,0.075,0.3,4.000,1048576,False
@@ -41,6 +40,7 @@ openai/gpt-6-luna,OpenAI: GPT-6 Luna,openai,0.1,0.5,5.000,1050000,False
 anthropic/claude-haiku-5.5,Anthropic: Claude Haiku 5.5,anthropic,0.1,0.5,5.000,1000000,False
 qwen/qwen3.8-omni-flash,Qwen: Qwen3.8 Omni Flash,qwen,0.15,0.47,3.133,1000000,False
 qwen/qwen3.8-flash,Qwen: Qwen3.8 Flash,qwen,0.15,0.47,3.133,1000000,False
+qwen/qwen3-30b-a3b,Qwen: Qwen3 30B A3B,qwen,0.12,0.5,4.167,40960,False
 deepseek/deepseek-v3.2,DeepSeek: DeepSeek V3.2,deepseek,0.26,0.38,1.462,163840,False
 meta-llama/llama-4-maverick,Meta: Llama 4 Maverick,meta-llama,0.35,1.0,2.857,524288,False
 minimax/minimax-m3,MiniMax: MiniMax M3,minimax,0.3,1.2,4.000,1048576,False
