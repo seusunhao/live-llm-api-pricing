@@ -7,13 +7,13 @@ google/gemma-3-4b-it,Google: Gemma 3 4B,google,0.04,0.05,1.250,131072,False
 meta-llama/llama-3.1-8b-instruct,Meta: Llama 3.1 8B Instruct,meta-llama,0.05,0.08,1.600,131072,False
 mistralai/mistral-small-24b-instruct-2501,Mistral: Mistral Small 3,mistralai,0.05,0.08,1.600,32768,False
 google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B,google,0.0329,0.1206,3.666,262144,False
-google/gemma-4-31b-it,Google: Gemma 4 31B,google,0.059,0.098,1.661,262144,False
 qwen/qwen3.7-flash,Qwen: Qwen3.7 Flash,qwen,0.03,0.13,4.333,1000000,False
 openai/gpt-oss-20b,OpenAI: gpt-oss-20b,openai,0.03,0.13,4.333,131072,False
 qwen/qwen4-35b-a3b,Qwen: Qwen4 35B A3B,qwen,0.02,0.15,7.500,1048576,False
 mistralai/ministral-3b-2512,Mistral: Ministral 3 3B 2512,mistralai,0.1,0.1,1.000,131072,False
 google/gemma-3-12b-it,Google: Gemma 3 12B,google,0.05,0.15,3.000,131072,False
 qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,qwen,0.085,0.125,1.471,262144,False
+google/gemma-4-31b-it,Google: Gemma 4 31B,google,0.083,0.14,1.687,262144,False
 deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,deepseek,0.06,0.18,3.000,1048576,False
 deepseek/deepseek-v4-flash,DeepSeek: DeepSeek V4 Flash 0423,deepseek,0.09,0.18,2.000,1048576,False
 mistralai/mistral-small-3.2-24b-instruct,Mistral: Mistral Small 3.2 24B,mistralai,0.075,0.2,2.667,131072,False

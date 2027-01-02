@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:19:41Z",
+  "generated_at": "2027-01-02T12:19:51Z",
   "source": "OpenRouter public API (https://openrouter.ai/api/v1/models)",
   "license": "CC BY 4.0",
   "currency": "USD",
@@ -87,16 +87,6 @@
       "is_free": false
     },
     {
-      "id": "google/gemma-4-31b-it",
-      "name": "Google: Gemma 4 31B",
-      "provider": "google",
-      "input_per_1m": 0.059,
-      "output_per_1m": 0.098,
-      "out_in_ratio": 1.661,
-      "context_length": 262144,
-      "is_free": false
-    },
-    {
       "id": "qwen/qwen3.7-flash",
       "name": "Qwen: Qwen3.7 Flash",
       "provider": "qwen",
@@ -153,6 +143,16 @@
       "input_per_1m": 0.085,
       "output_per_1m": 0.125,
       "out_in_ratio": 1.471,
+      "context_length": 262144,
+      "is_free": false
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "provider": "google",
+      "input_per_1m": 0.083,
+      "output_per_1m": 0.14,
+      "out_in_ratio": 1.687,
       "context_length": 262144,
       "is_free": false
     },
